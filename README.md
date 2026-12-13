@@ -61,24 +61,24 @@ Here's an example of how I incorporate IsoTimer into my regular gym workouts:
 
 ### Round 1
 1. **Dips:** Slowly and steadily until failure. No rep counting.
-2. **Yielding Isometric Squat:** Using IsoTimer.
+2. **Overcoming Isometric Squat:** Using IsoTimer.
 3. **Pullups:** Slowly and steadily until failure. No rep counting.
 4. **Calf Raises:** Using weights.
 
 ### Round 2
-1. **Single-Leg Wall Squat:** 35 seconds on the right leg, followed by 35 seconds on the left leg.
-2. **Yielding Isometric Pushup:** Hold until failure (without IsoTimer).
+1. **Yielding Isometric Single-Leg Wall Squat:** 35 seconds on the right leg, followed by 35 seconds on the left leg.
+2. **Overcoming Isometric Pushup:** Hold until failure (without IsoTimer).
 3. **Pushups:** Slowly and steadily until failure. No rep counting.
-4. **Wall Squat:** Hold until failure (without IsoTimer).
+4. **Yielding Isometric Wall Squat:** Hold until failure (without IsoTimer).
 5. **Pullups:** Slowly and steadily until failure. No rep counting.
 6. **Calf Raises:** Using weights.
 
 ### Round 3
-1. **Yielding Isometric Squat:** Using IsoTimer.
-2. **Isometric Curls:** Using IsoTimer.
-3. **Isometric Deadlift:** Using IsoTimer.
-4. **Isometric Shoulder Raise:** Using IsoTimer.
-5. **Isometric Neck/Triceps Extension:** Using IsoTimer.
+1. **Overcoming Isometric Squat:** Using IsoTimer.
+2. **Overcoming Isometric Curls:** Using IsoTimer.
+3. **Overcoming Isometric Deadlift:** Using IsoTimer.
+4. **Overcoming Isometric Shoulder Raise:** Using IsoTimer.
+5. **Overcoming Isometric Neck/Triceps Extension:** Using IsoTimer.
 
 **Customize your own routine to what works best for you!**
 
