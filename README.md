@@ -76,7 +76,7 @@ Here's an example of how I incorporate IsoTimer into my regular gym workouts:
 ### Round 3
 1. **Yielding Isometric Squat:** Using IsoTimer.
 2. **Isometric Curls:** Using IsoTimer.
-3. **Deadlift:** Using IsoTimer.
+3. **Isometric Deadlift:** Using IsoTimer.
 4. **Isometric Shoulder Raise:** Using IsoTimer.
 5. **Isometric Neck/Triceps Extension:** Using IsoTimer.
 
