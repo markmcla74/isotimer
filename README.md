@@ -30,7 +30,7 @@ Finish with your strongest controlled effort.
 
 The approach is based on the isometric training methodology taught by **Steve Maxwell**.
 
-The **Delay Buttons** can be used either to get into position before the timing starts, or as timed recovery periods between exercises.
+The **Delay buttons** can be used either to get into position before the timing starts, or as timed recovery periods between exercises.
 
 ---
 
@@ -55,6 +55,48 @@ You can also see Steve Maxwell discussing and demonstrating isometric training h
 Work at an intensity appropriate for your experience and physical condition. If you experience sharp or unusual pain, back off rather than trying to push through it.
 
 ---
+## How I Use IsoTimer in a Typical Gym Workout
+
+Here's an example of how I incorporate IsoTimer into my regular gym workouts:
+
+### Round 1
+1. **Dips:** Slowly and steadily until failure. No rep counting.
+2. **Yielding Isometric Squat:** Using IsoTimer.
+3. **Pullups:** Slowly and steadily until failure. No rep counting.
+4. **Calf Raises:** Using weights.
+
+### Round 2
+1. **Single-Leg Wall Squat:** 35 seconds on the right leg, followed by 35 seconds on the left leg.
+2. **Yielding Isometric Pushup:** Hold until failure (without IsoTimer).
+3. **Pushups:** Slowly and steadily until failure. No rep counting.
+4. **Wall Squat:** Hold until failure (without IsoTimer).
+5. **Pullups:** Slowly and steadily until failure. No rep counting.
+6. **Calf Raises:** Using weights.
+
+### Round 3
+1. **Yielding Isometric Squat:** Using IsoTimer.
+2. **Isometric Curls:** Using IsoTimer.
+3. **Deadlift:** Using IsoTimer.
+4. **Isometric Shoulder Raise:** Using IsoTimer.
+5. **Isometric Neck/Triceps Extension:** Using IsoTimer.
+
+**Customize your own routine to what works best for you!**
+
+---
+
+### Not Everything Needs to Be Measured
+
+Most fitness apps encourage you to track everything: repetitions, duration, personal records, progress charts, and performance statistics.
+
+But I believe in a different approach to strength training.
+
+I don't worry about competing with my previous workout or setting personal bests. I simply focus on the exercise, fatigue my muscles, and do the best I can in that moment.
+
+Every day is different. Your strength, energy, and endurance can vary. There's no need to turn every workout into a competition with yourself.
+
+IsoTimer is designed around this philosophy. The timer provides structure and guidance, but it doesn't need to measure or judge your performance.
+
+---
 
 ## Go Further
 
@@ -76,7 +118,7 @@ Drew Baye's book on Timed Static Contractions is an excellent additional resourc
 
 ## Equipment for Overcoming Isometrics
 
-Here are two pieces of equipment that I recommend for overcoming isometric exercises:
+Here are two examples of equipment that can be useful for overcoming isometric exercises:
 
 <table>
   <tr>
@@ -118,6 +160,7 @@ Once installed, IsoTimer has its own icon on your home screen and can be launche
 ---
 
 ## Make It Your Own
+
 
 IsoTimer is a **Progressive Web App**. The complete source code is available here on GitHub.
 **[Source Code →](https://github.com/markmcla74/isotimer/tree/main)**
