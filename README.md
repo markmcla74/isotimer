@@ -57,7 +57,9 @@ Work at an intensity appropriate for your experience and physical condition. If 
 ---
 ## How I Use IsoTimer in a Typical Gym Workout
 
-Here's an example of how I incorporate IsoTimer into my regular gym workouts:
+My isometric gym workout takes approximately 35 minutes and, in terms of perceived difficulty, is comparable to one of the more intense P90X3 workouts. I keep the transitions between exercises relatively short, which adds a cardio component to the routine.
+
+I also regularly follow home workout programs, including P90X, P90X3, Rushfit, and FlowFit by Scott Sonnon. My gym routine is simply another way I like to train.
 
 ### Round 1
 1. **Dips:** Slowly and steadily until failure. No rep counting.
